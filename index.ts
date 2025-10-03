@@ -1,15 +1,21 @@
-const promesaRickyMorty = fetch ("https://rickandmortyapi.com/api/character/1");
-promesaRickyMorty.then((response)=>{
- const data = response.json();
- data.then((character)=>{
-     console.log(data);
+import axios from "axios";
 
- });
+//ejercicio 1
+function sumaRecursiva(arr: number[]): number {
 
-})
-.catch((error)=>{
-    console.log("error de peticion",error);
-})
-.finally(()=>{
-    console.log("felicidades has conseguido un personaje o no");
-});
+  if(arr.length===0){
+    return 0;
+
+  }else{
+    let numero=0;
+    numero=arr.at(arr.length-1) as number
+    arr.pop();
+    return numero+sumaRecursiva(arr);
+  }
+}
+
+
+const numeros: number[] = [1,2,3,4,5];
+
+const resultadoSuma = sumaRecursiva(numeros);
+console.log(resultadoSuma)
