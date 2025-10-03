@@ -19,3 +19,5 @@ const numeros: number[] = [1,2,3,4,5];
 
 const resultadoSuma = sumaRecursiva(numeros);
 console.log(resultadoSuma)
+
+// Ejercicio 2
